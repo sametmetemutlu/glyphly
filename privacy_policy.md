@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **App Name:** Glyphly
-**Last Updated:** March 19, 2026
-**Contact:** glyphly@fan-flash.com
+**Last Updated:** December 18, 2026
+**Contact:** metetaken@icloud.com
 
 ---
 
@@ -63,7 +63,7 @@ Glyphly uses the following third-party service:
 
 ## 6. Children's Privacy
 
-Glyphly is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through our App, please contact us at glyphly@fan-flash.com and we will take steps to delete such information.
+Glyphly is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through our App, please contact us at metetaken@icloud.com and we will take steps to delete such information.
 
 ---
 
@@ -71,7 +71,7 @@ Glyphly is not directed at children under the age of 13. We do not knowingly col
 
 Since we do not collect or store personal data on our servers, there is no personal data for us to provide, delete, or transfer. For advertising data collected by Google, please refer to Google's Privacy Policy and use Google's ad settings to manage your preferences.
 
-If you are a resident of the European Economic Area (EEA) or California, you may have additional rights regarding your data. Please contact us at glyphly@fan-flash.com for any privacy-related requests.
+If you are a resident of the European Economic Area (EEA) or California, you may have additional rights regarding your data. Please contact us at metetaken@icloud.com for any privacy-related requests.
 
 ---
 
@@ -91,8 +91,8 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 
 If you have any questions about this Privacy Policy, please contact us:
 
-**Email:** glyphly@fan-flash.com
+**Email:** metetaken@icloud.com
 
 ---
 
-*This Privacy Policy was last updated on March 19, 2026.*
+*This Privacy Policy was last updated on December 18, 2026.*
