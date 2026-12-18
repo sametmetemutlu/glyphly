@@ -1,8 +1,8 @@
 # Terms of Service
 
 **App Name:** Glyphly
-**Last Updated:** March 19, 2026
-**Contact:** glyphly@fan-flash.com
+**Last Updated:** December 18, 2026
+**Contact:** metetaken@icloud.com
 
 ---
 
@@ -100,8 +100,8 @@ These Terms shall be governed by and construed in accordance with applicable law
 
 If you have any questions about these Terms of Service, please contact us:
 
-**Email:** glyphly@fan-flash.com
+**Email:** metetaken@icloud.com
 
 ---
 
-*These Terms of Service were last updated on March 19, 2026.*
+*These Terms of Service were last updated on December 18, 2026.*
